@@ -1,0 +1,15 @@
+# Railway only builds the Go backend. Ignore frontend + dev artifacts to speed up.
+apps/
+packages/
+e2e/
+docs/
+scripts/
+node_modules/
+.next/
+.turbo/
+pnpm-lock.yaml
+Dockerfile.web
+docker-compose.yml
+docker-compose.selfhost.yml
+*.md
+!README.md
