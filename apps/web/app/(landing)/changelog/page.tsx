@@ -4,10 +4,10 @@ import { ChangelogPageClient } from "@/features/landing/components/changelog-pag
 export const metadata: Metadata = {
   title: "Changelog",
   description:
-    "See what's new in Multica — latest features, improvements, and fixes.",
+    "See what's new in 30x.company — latest features, improvements, and fixes.",
   openGraph: {
-    title: "Changelog | Multica",
-    description: "Latest updates and releases from Multica.",
+    title: "Changelog | 30x.company",
+    description: "Latest updates and releases from 30x.company.",
     url: "/changelog",
   },
   alternates: {

@@ -18,7 +18,7 @@ import { useWindowOverlayStore } from "@/stores/window-overlay-store";
 // Public web app URL — injected at build time via .env.production. Falls
 // back to the production host for dev builds so "Copy link" yields a URL
 // that actually points somewhere a teammate can open.
-const APP_URL = import.meta.env.VITE_APP_URL || "https://multica.ai";
+const APP_URL = import.meta.env.VITE_APP_URL || "https://30x.company";
 
 /**
  * Extract the leading workspace slug from a path, or null if the path isn't
